@@ -1,0 +1,174 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Nyx Store",
+      "essence": "The Night Market of the Future",
+      "vibe": "Premium, Ethereal, Cyber-Noir",
+      "emotional_archetype": "The Maverick (Rule-breaking, Exclusive)",
+      "target_audience": "Brazilian Gamers, Tech Enthusiasts, Digital Collectors"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Rajdhani, sans-serif",
+        "body": "Be Vietnam Pro, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "styles": {
+        "h1": "font-heading text-5xl md:text-7xl font-bold tracking-tight uppercase leading-none bg-gradient-to-br from-white via-white to-white/50 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]",
+        "h2": "font-heading text-3xl md:text-5xl font-bold tracking-tight uppercase",
+        "h3": "font-heading text-2xl md:text-3xl font-semibold tracking-wide text-primary-300",
+        "body_large": "font-body text-lg leading-relaxed text-gray-300",
+        "body_default": "font-body text-base leading-relaxed text-gray-400",
+        "caption": "font-mono text-xs tracking-widest text-primary-400/70 uppercase"
+      },
+      "installation": {
+        "google_fonts_url": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&family=Rajdhani:wght@500;600;700&display=swap"
+      }
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "DEFAULT": "#0B0B0F",
+          "secondary": "#101016",
+          "tertiary": "#16161E"
+        },
+        "primary": {
+          "DEFAULT": "#7C3AED",
+          "foreground": "#FFFFFF",
+          "glow": "rgba(124, 58, 237, 0.6)",
+          "50": "#F5F3FF",
+          "100": "#EDE9FE",
+          "200": "#DDD6FE",
+          "300": "#C4B5FD",
+          "400": "#A78BFA",
+          "500": "#8B5CF6",
+          "600": "#7C3AED",
+          "700": "#6D28D9",
+          "800": "#5B21B6",
+          "900": "#4C1D95"
+        },
+        "accent": {
+          "cyan": "#00F0FF",
+          "magenta": "#FF003C",
+          "warning": "#F59E0B",
+          "success": "#10B981"
+        },
+        "neutral": {
+          "50": "#FAFAFA",
+          "100": "#F4F4F5",
+          "200": "#E4E4E7",
+          "300": "#D4D4D8",
+          "400": "#A1A1AA",
+          "500": "#71717A",
+          "600": "#52525B",
+          "700": "#3F3F46",
+          "800": "#27272A",
+          "900": "#18181B",
+          "950": "#09090B"
+        }
+      },
+      "gradients": {
+        "brand": "bg-gradient-to-r from-primary-600 to-primary-400",
+        "dark_glass": "bg-gradient-to-b from-white/10 to-white/5",
+        "glow_text": "bg-gradient-to-r from-white via-primary-200 to-white"
+      }
+    },
+    "spacing": {
+      "container": "container mx-auto px-4 md:px-6 lg:px-8",
+      "section_padding": "py-24 md:py-32",
+      "card_padding": "p-6 md:p-8"
+    },
+    "borders": {
+      "radius": {
+        "sm": "0px",
+        "md": "2px",
+        "lg": "4px",
+        "full": "9999px"
+      },
+      "styles": {
+        "default": "border border-white/10",
+        "glow": "border border-primary-500/50 shadow-[0_0_15px_rgba(124,58,237,0.3)]",
+        "tech": "border-l-2 border-l-primary-500 border-y border-r border-y-white/5 border-r-white/5"
+      }
+    },
+    "layout": {
+      "grid_patterns": {
+        "bento_hero": "grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[minmax(100px,auto)]",
+        "product_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8",
+        "dashboard_layout": "grid grid-cols-1 lg:grid-cols-[280px_1fr] min-h-screen"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "relative overflow-hidden bg-primary-600 text-white px-8 py-4 font-bold uppercase tracking-widest transition-all hover:bg-primary-500 hover:shadow-[0_0_30px_rgba(124,58,237,0.6)] active:scale-95 clip-path-slant",
+        "secondary": "border border-white/20 bg-transparent text-white px-6 py-3 font-medium uppercase tracking-wider hover:border-white/50 hover:bg-white/5 transition-all",
+        "ghost": "text-gray-400 hover:text-white transition-colors uppercase tracking-wider text-sm font-semibold"
+      },
+      "cards": {
+        "product": "group relative bg-background-secondary border border-white/5 hover:border-primary-500/50 transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_10px_40px_-10px_rgba(124,58,237,0.2)] overflow-hidden",
+        "feature": "bg-white/5 backdrop-blur-sm border border-white/10 p-8 hover:bg-white/10 transition-colors"
+      },
+      "inputs": {
+        "default": "bg-background-tertiary border border-white/10 focus:border-primary-500 focus:ring-1 focus:ring-primary-500 rounded-none h-12 px-4 text-white placeholder:text-gray-600 transition-all"
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": "backdrop-blur-xl bg-black/40 border border-white/10 shadow-2xl",
+      "neon_glow": "shadow-[0_0_20px_rgba(124,58,237,0.5)]",
+      "grid_background": "bg-[url('https://grainy-gradients.vercel.app/noise.svg')] bg-opacity-20",
+      "tech_lines": "absolute h-px w-full bg-gradient-to-r from-transparent via-primary-500/50 to-transparent opacity-20"
+    },
+    "motion": {
+      "hover": "transition-all duration-300 ease-out",
+      "page_transition": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "exit": { "opacity": 0, "y": -20 },
+        "transition": { "duration": 0.4, "ease": "easeOut" }
+      }
+    }
+  },
+  "asset_sources": {
+    "images": {
+      "hero_bg": "search: 'cyberpunk city night neon rain'",
+      "product_placeholder": "search: 'futuristic gaming hardware glowing'",
+      "avatar_placeholder": "search: 'cyberpunk character portrait'",
+      "texture_noise": "search: 'black noise texture'"
+    },
+    "icons": "Lucide React (already installed). Use strictly. No emojis."
+  },
+  "implementation_rules": {
+    "framework": "React (JS) + Tailwind CSS + Shadcn UI",
+    "theme_mode": "dark (forced)",
+    "mobile_first": true,
+    "language": "pt-BR",
+    "currency": "BRL",
+    "border_radius_override": "0.25rem"
+  },
+  "universal_guidelines": [
+    "NEVER use gradients for text readability unless it's a large heading.",
+    "Avoid 'Inter' font. Use 'Rajdhani' for headers to sell the futuristic vibe.",
+    "Buttons should ideally have a 'clip-path' polygon shape for that 'cyber' feel.",
+    "Use massive spacing (py-32) for landing page sections.",
+    "Input fields should be boxy and dark, not rounded and white.",
+    "Always add a subtle noise texture overlay to the background to avoid 'digital flatness'."
+  ],
+  "page_specifics": {
+    "landing": {
+      "hero": "Full viewport height. Video or dark immersive image background. Glitch text effects.",
+      "bento_grid": "Use for features section. Uneven grid cells with glowing borders."
+    },
+    "product_detail": {
+      "gallery": "Sticky on desktop. Large, immersive images.",
+      "buy_section": "Fixed bottom bar on mobile. Prominent 'Instant Delivery' badge."
+    },
+    "checkout": {
+      "layout": "Distraction-free. No header/footer navigation.",
+      "pix_section": "Highlight the QR code with a scanning animation."
+    },
+    "admin": {
+      "layout": "Sidebar navigation. High density data tables.",
+      "charts": "Line charts with gradient fill (AreaChart). Dark tooltip backgrounds."
+    }
+  }
+}
